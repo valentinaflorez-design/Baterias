@@ -27,7 +27,7 @@ export const INSPECTOR_OPTIONS: InspectorOption[] = [
   { value: 'Ferley Perez',   label: 'Ferley Perez'   },
   { value: 'Jhonatan Idarraga', label: 'Jonathan Idarraga' },
   { value: 'Kevin Johan Morales', label: 'Kevin Johan Morales'},
-  { value: 'Vidalvis Quintana', label: 'Vidalvis Quintana'},
+  { value: 'Daniel Castro', label: 'Daniel Castro'},
    { value: 'Adrian Felipe Sanchez', label: 'Adrian Felipe Sanchez'},
   { value: 'Darlinton Jair Mozquera', label: 'Darlinton Jair Mozquera'},
   { value: 'Valentina Florez', label: 'Valentina Florez'}
